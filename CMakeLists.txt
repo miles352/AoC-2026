@@ -5,3 +5,4 @@ set(CMAKE_CXX_STANDARD 26)
 
 add_subdirectory(Day_1)
 add_subdirectory(Day_2)
+add_subdirectory(Day_3)
