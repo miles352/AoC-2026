@@ -107,7 +107,7 @@ int main()
     auto tp = system_clock::now();
     pt1();
     std::println("Part 1 took {}ms to execute!", duration_cast<milliseconds>(system_clock::now() - tp).count());
-    pt2();
     tp = system_clock::now();
+    pt2();
     std::println("Part 2 took {}ms to execute!", duration_cast<milliseconds>(system_clock::now() - tp).count());
 }
